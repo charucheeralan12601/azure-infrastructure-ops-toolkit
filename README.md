@@ -58,3 +58,9 @@ This project is intended for educational and demonstration purposes. Always revi
 ## License
 
 This project is licensed under the MIT License.
+
+## Learning Progress
+
+- Created my first PowerShell server health monitoring script.
+- Executed and tested the script locally.
+- Practising Git and GitHub workflows.
